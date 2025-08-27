@@ -1,0 +1,20 @@
+<!-- backend/views/register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Register</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <h1>Register</h1>
+  <form id="registerForm" autocomplete="off">
+    <label>Username <input id="regUsername" required /></label>
+    <label>Password <input id="regPassword" type="password" required minlength="4" /></label>
+    <button type="submit">Create account</button>
+    <div id="registerError" class="error"></div>
+  </form>
+  <p><a href="/">Back to Login</a></p>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>
